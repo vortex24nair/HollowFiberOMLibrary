@@ -1,0 +1,49 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1000 520' width='1000' height='520' font-family='Helvetica, Arial, sans-serif'><title>Library structure</title><defs><marker id='aL' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='12' markerHeight='12' markerUnits='userSpaceOnUse' orient='auto-start-reverse'><path d='M0,0 L10,5 L0,10 z' fill='#257de0'/></marker><marker id='aS' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='12' markerHeight='12' markerUnits='userSpaceOnUse' orient='auto-start-reverse'><path d='M0,0 L10,5 L0,10 z' fill='#f47230'/></marker><marker id='aH' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='11' markerHeight='11' markerUnits='userSpaceOnUse' orient='auto-start-reverse'><path d='M0,0 L10,5 L0,10 z' fill='#ec4647'/></marker><marker id='aK' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='9' markerHeight='9' markerUnits='userSpaceOnUse' orient='auto-start-reverse'><path d='M0,0 L10,5 L0,10 z' fill='#555555'/></marker><marker id='dim' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='9' markerHeight='9' markerUnits='userSpaceOnUse' orient='auto-start-reverse'><path d='M0,1 L9,5 L0,9' fill='none' stroke='#555555' stroke-width='1.4'/></marker><linearGradient id='shellG' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#c9d3dc'/><stop offset='0.35' stop-color='#f4f7fa'/><stop offset='1' stop-color='#b9c5d0'/></linearGradient><linearGradient id='capG' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#8d98a3'/><stop offset='0.4' stop-color='#c4ccd4'/><stop offset='1' stop-color='#7d8893'/></linearGradient><pattern id='pores' width='7' height='7' patternUnits='userSpaceOnUse'><rect width='7' height='7' fill='#d9d9d9'/><circle cx='2' cy='2' r='1.3' fill='#ffffff'/><circle cx='5.5' cy='5.2' r='1' fill='#ffffff'/></pattern><pattern id='hatch' width='8' height='8' patternUnits='userSpaceOnUse' patternTransform='rotate(45)'><rect width='8' height='8' fill='#eeeeee'/><line x1='0' y1='0' x2='0' y2='8' stroke='#bdbdbd' stroke-width='2'/></pattern></defs><rect x='0' y='0' width='1000' height='520' rx='14' fill='#ffffff'/><text x='28' y='40' font-size='21' fill='#191919' text-anchor='start' font-weight='bold' font-style='normal'>How the library is organized</text>
+<rect x='28' y='66' width='944' height='92' rx='10' fill='#f6f9fd' stroke='#9fb7d3' stroke-width='1.4'/>
+<text x='42' y='90' font-size='14' fill='#191919' text-anchor='start' font-weight='bold' font-style='normal'>Your model: an OMEdit diagram or a few lines of Modelica</text>
+<text x='42' y='112' font-size='12' fill='#555555' text-anchor='start' font-weight='normal' font-style='normal'>Sources → module(s) → sinks, wired through ports that carry p, T and flows.</text>
+<text x='42' y='130' font-size='12' fill='#555555' text-anchor='start' font-weight='normal' font-style='normal'>Examples: CO2/CH4 separation, seawater DCMD, thin-disk modules, RO maldistribution, the DMHP system.</text>
+<rect x='28' y='190' width='300' height='112' rx='10' fill='#fff7ef' stroke='#e8b48f' stroke-width='1.4'/>
+<text x='42' y='214' font-size='14' fill='#191919' text-anchor='start' font-weight='bold' font-style='normal'>GasModules</text>
+<text x='42' y='236' font-size='12' fill='#555555' text-anchor='start' font-weight='normal' font-style='normal'>GasMembraneModule</text>
+<text x='42' y='254' font-size='12' fill='#555555' text-anchor='start' font-weight='normal' font-style='normal'>GasSource, ClosedEnd, GasSink</text>
+<text x='42' y='272' font-size='12' fill='#555555' text-anchor='start' font-weight='normal' font-style='normal'>any gas/vapour mixture</text>
+<rect x='350' y='190' width='300' height='112' rx='10' fill='#fff7ef' stroke='#e8b48f' stroke-width='1.4'/>
+<text x='364' y='214' font-size='14' fill='#191919' text-anchor='start' font-weight='bold' font-style='normal'>LiquidModules</text>
+<text x='364' y='236' font-size='12' fill='#555555' text-anchor='start' font-weight='normal' font-style='normal'>DCMDModule, ROModule</text>
+<text x='364' y='254' font-size='12' fill='#555555' text-anchor='start' font-weight='normal' font-style='normal'>LiquidSource, LiquidSink</text>
+<text x='364' y='272' font-size='12' fill='#555555' text-anchor='start' font-weight='normal' font-style='normal'>brine / seawater</text>
+<rect x='672' y='190' width='300' height='112' rx='10' fill='#fff7ef' stroke='#e8b48f' stroke-width='1.4'/>
+<text x='686' y='214' font-size='14' fill='#191919' text-anchor='start' font-weight='bold' font-style='normal'>Components (v0.1)</text>
+<text x='686' y='236' font-size='12' fill='#555555' text-anchor='start' font-weight='normal' font-style='normal'>Dryer, DM, RM, WVC, VP, HRV</text>
+<text x='686' y='254' font-size='12' fill='#555555' text-anchor='start' font-weight='normal' font-style='normal'>dual-module humidity pump</text>
+<text x='686' y='272' font-size='12' fill='#555555' text-anchor='start' font-weight='normal' font-style='normal'>after Oh et al. 2025</text>
+<rect x='28' y='334' width='300' height='112' rx='10' fill='#f4f4f4' stroke='#bdbdbd' stroke-width='1.4'/>
+<text x='42' y='358' font-size='14' fill='#191919' text-anchor='start' font-weight='bold' font-style='normal'>Media</text>
+<text x='42' y='380' font-size='12' fill='#555555' text-anchor='start' font-weight='normal' font-style='normal'>Peng-Robinson mixtures, fugacity</text>
+<text x='42' y='398' font-size='12' fill='#555555' text-anchor='start' font-weight='normal' font-style='normal'>IAPWS water fits, Pitzer NaCl</text>
+<text x='42' y='416' font-size='12' fill='#555555' text-anchor='start' font-weight='normal' font-style='normal'>viscosity, conductivity, diffusivity</text>
+<rect x='350' y='334' width='300' height='112' rx='10' fill='#f4f4f4' stroke='#bdbdbd' stroke-width='1.4'/>
+<text x='364' y='358' font-size='14' fill='#191919' text-anchor='start' font-weight='bold' font-style='normal'>Correlations</text>
+<text x='364' y='380' font-size='12' fill='#555555' text-anchor='start' font-weight='normal' font-style='normal'>friction, lumen and shell Sh/Nu</text>
+<text x='364' y='398' font-size='12' fill='#555555' text-anchor='start' font-weight='normal' font-style='normal'>cross-flow, entrance length</text>
+<text x='364' y='416' font-size='12' fill='#555555' text-anchor='start' font-weight='normal' font-style='normal'>packing statistics, flow split</text>
+<rect x='672' y='334' width='300' height='112' rx='10' fill='#f4f4f4' stroke='#bdbdbd' stroke-width='1.4'/>
+<text x='686' y='358' font-size='14' fill='#191919' text-anchor='start' font-weight='bold' font-style='normal'>Functions, Icons</text>
+<text x='686' y='380' font-size='12' fill='#555555' text-anchor='start' font-weight='normal' font-style='normal'>DMHP helpers (psat, ε-NTU, ...)</text>
+<text x='686' y='398' font-size='12' fill='#555555' text-anchor='start' font-weight='normal' font-style='normal'>component graphics</text>
+<text x='686' y='416' font-size='12' fill='#555555' text-anchor='start' font-weight='normal' font-style='normal'></text>
+<line x1='178' y1='160' x2='178' y2='186' stroke='#555555' stroke-width='1.4' marker-end='url(#aK)'/>
+<line x1='500' y1='160' x2='500' y2='186' stroke='#555555' stroke-width='1.4' marker-end='url(#aK)'/>
+<line x1='822' y1='160' x2='822' y2='186' stroke='#555555' stroke-width='1.4' marker-end='url(#aK)'/>
+<line x1='178' y1='313' x2='822' y2='313' stroke='#555555' stroke-width='1.2'/>
+<line x1='178' y1='304' x2='178' y2='313' stroke='#555555' stroke-width='1.2'/>
+<line x1='178' y1='313' x2='178' y2='330' stroke='#555555' stroke-width='1.4' marker-end='url(#aK)'/>
+<line x1='500' y1='304' x2='500' y2='313' stroke='#555555' stroke-width='1.2'/>
+<line x1='500' y1='313' x2='500' y2='330' stroke='#555555' stroke-width='1.4' marker-end='url(#aK)'/>
+<line x1='822' y1='304' x2='822' y2='313' stroke='#555555' stroke-width='1.2'/>
+<line x1='822' y1='313' x2='822' y2='330' stroke='#555555' stroke-width='1.4' marker-end='url(#aK)'/>
+<rect x='380' y='303' width='240' height='20' fill='#ffffff'/>
+<text x='500' y='318' font-size='12' fill='#555555' text-anchor='middle' font-weight='normal' font-style='normal'>all modules are built on</text>
+<text x='28' y='478' font-size='13' fill='#191919' text-anchor='start' font-weight='normal' font-style='normal'>Inside each module: split into n segments → local transfer (films + membrane) → march, fixed point or 2-D sweep</text>
+<text x='28' y='498' font-size='13' fill='#191919' text-anchor='start' font-weight='normal' font-style='normal'>→ outlets, plus checks: flow regime, correlation range, condensation, near-critical gas, balances, convergence.</text></svg>

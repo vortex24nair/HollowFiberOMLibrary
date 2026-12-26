@@ -1,0 +1,6 @@
+limit: no CP, no bore drop, no friction, high feed flow perm  20.67 m3/d  rec   0.4%  rej  99.89%  CPin 1.000  p_bore,closed  1.01 bar  dp_feed 0.000 bar  Re 772.8  mass bal: water -5.1e-16, salt -3.4e-16
+no CP, no bore drop                           perm  15.60 m3/d  rec  32.5%  rej  99.83%  CPin 1.000  p_bore,closed  1.01 bar  dp_feed 0.207 bar  Re 7.7  mass bal: water -7.8e-16, salt +3.6e-16
+CP, no bore drop                              perm  12.92 m3/d  rec  26.9%  rej  99.77%  CPin 1.192  p_bore,closed  1.01 bar  dp_feed 0.215 bar  Re 7.7  mass bal: water +0.0e+00, salt -1.8e-16
+CP + bore drop (axial mode)                   perm  12.44 m3/d  rec  25.9%  rej  99.77%  CPin 1.192  p_bore,closed  2.58 bar  dp_feed 0.216 bar  Re 7.7  mass bal: water -3.9e-16, salt -3.6e-16
+axial mode, 6.5 MPa                           perm  16.41 m3/d  rec  34.2%  rej  99.80%  CPin 1.268  p_bore,closed  3.05 bar  dp_feed 0.205 bar  Re 7.7  mass bal: water +3.4e-16, salt +0.0e+00
+analytic Jw at feed conditions = 7.9110e-07 m/s -> 20.72 m3/d ; module at 0.2 % recovery gives 20.67 m3/d

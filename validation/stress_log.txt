@@ -1,0 +1,105 @@
+== A/B. orientation x flow direction x end zones (long modules)
+gas CO2/CH4 (PR)   {'feedInLumen': 'true', 'counterCurrent': 'true', 'crossFlowEnds': 'false', 'eos': '2'} {'stageCut': 0.37211, 'y_perm[1]': 0.75634, 'massBalanceError': 1.8431e-16, 'energyBalanceError': 3.8891e-10, 'residual': 6.878e-09}
+gas CO2/CH4 (PR)   {'feedInLumen': 'true', 'counterCurrent': 'true', 'crossFlowEnds': 'true', 'eos': '2'} {'stageCut': 0.37213, 'y_perm[1]': 0.75633, 'massBalanceError': 9.7578e-17, 'energyBalanceError': 3.8692e-10, 'residual': 3.6714e-09}
+gas CO2/CH4 (PR)   {'feedInLumen': 'true', 'counterCurrent': 'false', 'crossFlowEnds': 'false', 'eos': '2'} {'stageCut': 0.36025, 'y_perm[1]': 0.74669, 'massBalanceError': 2.06e-16, 'energyBalanceError': 4.5649e-09, 'residual': 0.0}
+gas CO2/CH4 (PR)   {'feedInLumen': 'true', 'counterCurrent': 'false', 'crossFlowEnds': 'true', 'eos': '2'} {'stageCut': 0.36025, 'y_perm[1]': 0.74669, 'massBalanceError': 1.1926e-16, 'energyBalanceError': 5.9792e-10, 'residual': 0.0}
+gas CO2/CH4 (PR)   {'feedInLumen': 'false', 'counterCurrent': 'true', 'crossFlowEnds': 'false', 'eos': '2'} {'stageCut': 0.37134, 'y_perm[1]': 0.7562, 'massBalanceError': 2.1684e-16, 'energyBalanceError': 2.7159e-10, 'residual': 9.8578e-09}
+gas CO2/CH4 (PR)   {'feedInLumen': 'false', 'counterCurrent': 'true', 'crossFlowEnds': 'true', 'eos': '2'} {'stageCut': 0.37147, 'y_perm[1]': 0.75615, 'massBalanceError': 2.1684e-17, 'energyBalanceError': 2.7444e-10, 'residual': 2.7623e-09}
+gas CO2/CH4 (PR)   {'feedInLumen': 'false', 'counterCurrent': 'false', 'crossFlowEnds': 'false', 'eos': '2'} {'stageCut': 0.36046, 'y_perm[1]': 0.74711, 'massBalanceError': 1.301e-16, 'energyBalanceError': 4.7529e-09, 'residual': 0.0}
+gas CO2/CH4 (PR)   {'feedInLumen': 'false', 'counterCurrent': 'false', 'crossFlowEnds': 'true', 'eos': '2'} {'stageCut': 0.36055, 'y_perm[1]': 0.74711, 'massBalanceError': 1.301e-16, 'energyBalanceError': 5.6761e-09, 'residual': 0.0}
+DCMD seawater      {'feedInLumen': 'true', 'counterCurrent': 'true', 'crossFlowEnds': 'false'} {'J_total': 8.6602e-05, 'T': 303.82, 'massBalanceError': 1.0652e-14, 'energyBalanceError': 1.298e-12, 'iterations': 3.0}
+DCMD seawater      {'feedInLumen': 'true', 'counterCurrent': 'true', 'crossFlowEnds': 'true'} {'J_total': 8.6686e-05, 'T': 303.87, 'massBalanceError': 1.0714e-14, 'energyBalanceError': 1.0297e-12, 'iterations': 3.0}
+DCMD seawater      {'feedInLumen': 'true', 'counterCurrent': 'false', 'crossFlowEnds': 'false'} {'J_total': 8.5589e-05, 'T': 303.65, 'massBalanceError': 5.0126e-16, 'energyBalanceError': 5.8327e-14, 'iterations': 0.0}
+DCMD seawater      {'feedInLumen': 'true', 'counterCurrent': 'false', 'crossFlowEnds': 'true'} {'J_total': 8.5649e-05, 'T': 303.7, 'massBalanceError': 0.0, 'energyBalanceError': 1.953e-14, 'iterations': 0.0}
+DCMD seawater      {'feedInLumen': 'false', 'counterCurrent': 'true', 'crossFlowEnds': 'false'} {'J_total': 9.9055e-05, 'T': 305.02, 'massBalanceError': 6.3284e-15, 'energyBalanceError': 5.4954e-13, 'iterations': 3.0}
+DCMD seawater      {'feedInLumen': 'false', 'counterCurrent': 'true', 'crossFlowEnds': 'true'} {'J_total': 9.9318e-05, 'T': 305.05, 'massBalanceError': 6.2658e-15, 'energyBalanceError': 4.2587e-13, 'iterations': 3.0}
+DCMD seawater      {'feedInLumen': 'false', 'counterCurrent': 'false', 'crossFlowEnds': 'false'} {'J_total': 9.763e-05, 'T': 304.79, 'massBalanceError': 6.2658e-17, 'energyBalanceError': 7.5867e-15, 'iterations': 0.0}
+DCMD seawater      {'feedInLumen': 'false', 'counterCurrent': 'false', 'crossFlowEnds': 'true'} {'J_total': 9.7892e-05, 'T': 304.82, 'massBalanceError': 1.2532e-16, 'energyBalanceError': 2.104e-14, 'iterations': 0.0}
+RO seawater        {'feedInLumen': 'false', 'permeateCoCurrent': 'false', 'crossFlowEnds': 'false'} {'Q_perm': 0.00013468, 'rejection': 0.99756, 'dp_feed': 21830.0, 'p_bore_closed': 248110.0, 'massBalanceError': 1.4647e-16}
+RO seawater        {'feedInLumen': 'false', 'permeateCoCurrent': 'false', 'crossFlowEnds': 'true'} {'Q_perm': 0.00013866, 'rejection': 0.99766, 'dp_feed': 23672.0, 'p_bore_closed': 251450.0, 'massBalanceError': 4.3942e-16}
+RO seawater        {'feedInLumen': 'false', 'permeateCoCurrent': 'true', 'crossFlowEnds': 'false'} {'Q_perm': 0.0001342, 'rejection': 0.99756, 'dp_feed': 21917.0, 'p_bore_closed': 285870.0, 'massBalanceError': 9.7649e-17}
+RO seawater        {'feedInLumen': 'false', 'permeateCoCurrent': 'true', 'crossFlowEnds': 'true'} {'Q_perm': 0.00013818, 'rejection': 0.99766, 'dp_feed': 23774.0, 'p_bore_closed': 291820.0, 'massBalanceError': 4.4402e-18}
+RO seawater        {'feedInLumen': 'true', 'permeateCoCurrent': 'false', 'crossFlowEnds': 'false'} {'Q_perm': 6.1965e-05, 'rejection': 0.99812, 'dp_feed': 1408700.0, 'p_bore_closed': 102350.0, 'massBalanceError': 1.7089e-16}
+RO seawater        {'feedInLumen': 'true', 'permeateCoCurrent': 'false', 'crossFlowEnds': 'true'} {'Q_perm': 6.1961e-05, 'rejection': 0.99812, 'dp_feed': 1408700.0, 'p_bore_closed': 102460.0, 'massBalanceError': 2.1971e-16}
+RO seawater        {'feedInLumen': 'true', 'permeateCoCurrent': 'true', 'crossFlowEnds': 'false'} {'Q_perm': 6.1956e-05, 'rejection': 0.99812, 'dp_feed': 1408800.0, 'p_bore_closed': 102870.0, 'massBalanceError': 2.4412e-17}
+RO seawater        {'feedInLumen': 'true', 'permeateCoCurrent': 'true', 'crossFlowEnds': 'true'} {'Q_perm': 6.1952e-05, 'rejection': 0.99812, 'dp_feed': 1408800.0, 'p_bore_closed': 103000.0, 'massBalanceError': 2.4412e-17}
+
+== C. thin disks (same area as the long module) and 0.5 m dinner plates
+gas disk, cross flow   {'feedInLumen': 'true', 'eos': '1'} {'stageCut': 0.386, 'y_perm[1]': 0.74358, 'massBalanceError': 4.3368e-17, 'energyBalanceError': 1.3353e-17, 'residual': 0.0}
+gas disk, cross flow   {'feedInLumen': 'true', 'eos': '2'} {'stageCut': 0.36975, 'y_perm[1]': 0.75405, 'massBalanceError': 5.421e-17, 'energyBalanceError': 2.8238e-09, 'residual': 0.0}
+gas disk, cross flow   {'feedInLumen': 'false', 'eos': '1'} {'stageCut': 0.38543, 'y_perm[1]': 0.74374, 'massBalanceError': 4.3368e-17, 'energyBalanceError': 2.6706e-17, 'residual': 0.0}
+gas disk, cross flow   {'feedInLumen': 'false', 'eos': '2'} {'stageCut': 0.36897, 'y_perm[1]': 0.75405, 'massBalanceError': 8.6736e-17, 'energyBalanceError': 3.1004e-09, 'residual': 0.0}
+gas disk, solved 1-D   {'feedInLumen': 'true', 'eos': '2'} {'stageCut': 0.37207, 'y_perm[1]': 0.75632, 'massBalanceError': 8.6736e-17, 'energyBalanceError': 2.5504e-10, 'residual': 3.0853e-09}
+gas disk, solved 1-D   {'feedInLumen': 'false', 'eos': '2'} {'stageCut': 0.36715, 'y_perm[1]': 0.75572, 'massBalanceError': 4.3368e-17, 'energyBalanceError': 1.0492e-10, 'residual': 7.6145e-09}
+gas 0.5 m plate        {'feedInLumen': 'true', 'eos': '2'} {'stageCut': 0.36967, 'y_perm[1]': 0.75417, 'massBalanceError': 1.1232e-16, 'energyBalanceError': 2.8225e-09, 'residual': 0.0}
+gas 0.5 m plate        {'feedInLumen': 'false', 'eos': '2'} {'stageCut': 0.36917, 'y_perm[1]': 0.7542, 'massBalanceError': 1.4976e-16, 'energyBalanceError': 3.093e-09, 'residual': 0.0}
+DCMD disk, cross flow  {'feedInLumen': 'true'} {'J_total': 8.6787e-05, 'T': 304.11, 'massBalanceError': 1.2532e-16, 'energyBalanceError': 8.8348e-15, 'iterations': 0.0}
+DCMD disk, cross flow  {'feedInLumen': 'false'} {'J_total': 9.5595e-05, 'T': 304.64, 'massBalanceError': 6.2658e-17, 'energyBalanceError': 5.9619e-15, 'iterations': 0.0}
+DCMD disk, solved 1-D  {'feedInLumen': 'true'} {'J_total': 5.8696e-05, 'T': 297.01, 'massBalanceError': 7.7069e-15, 'energyBalanceError': 2.9869e-12, 'iterations': 3.0}
+DCMD disk, solved 1-D  {'feedInLumen': 'false'} {'J_total': 5.0989e-05, 'T': 299.65, 'massBalanceError': 1.3785e-15, 'energyBalanceError': 1.9629e-14, 'iterations': 3.0}
+DCMD 0.5 m plate       {'feedInLumen': 'true'} {'J_total': 0.0019453, 'T': 304.56, 'massBalanceError': 3.1568e-16, 'energyBalanceError': 2.779e-15, 'iterations': 0.0}
+DCMD 0.5 m plate       {'feedInLumen': 'false'} {'J_total': 0.0022568, 'T': 305.23, 'massBalanceError': 2.2549e-16, 'energyBalanceError': 7.0799e-15, 'iterations': 0.0}
+RO disk                {'feedInLumen': 'false'} {'Q_perm': 0.00015669, 'rejection': 0.99799, 'dp_feed': 47637.0, 'p_bore_closed': 0.0, 'massBalanceError': 1.4647e-16}
+RO disk                {'feedInLumen': 'true'} {'Q_perm': 8.5909e-05, 'rejection': 0.99862, 'dp_feed': 3543.1, 'p_bore_closed': 101330.0, 'massBalanceError': 1.2206e-16}
+
+== D. grid convergence
+{'case': 'DCMD long counter', 'n': 10, 'J': 8.659984913097102e-05}
+{'case': 'DCMD long counter', 'n': 20, 'J': 8.660180428807148e-05}
+{'case': 'DCMD long counter', 'n': 40, 'J': 8.660229998340142e-05}
+{'case': 'DCMD long counter', 'n': 80, 'J': 8.660242478722102e-05}
+{'case': 'DCMD long counter', 'n': 160, 'J': 8.660245609923013e-05}
+{'case': 'DCMD disk cross', 'n': 10, 'nCross': 5, 'J': 8.671458807080692e-05}
+{'case': 'DCMD disk cross', 'n': 20, 'nCross': 10, 'J': 8.678259454877355e-05}
+{'case': 'DCMD disk cross', 'n': 40, 'nCross': 20, 'J': 8.679890641166368e-05}
+{'case': 'DCMD disk cross', 'n': 80, 'nCross': 40, 'J': 8.680290163408831e-05}
+{'case': 'gas disk cross PR', 'n': 10, 'nCross': 5, 'stageCut': 0.3689227103484262}
+{'case': 'gas disk cross PR', 'n': 20, 'nCross': 10, 'stageCut': 0.3689667977695844}
+{'case': 'gas disk cross PR', 'n': 40, 'nCross': 20, 'stageCut': 0.36898059814936607}
+{'case': 'gas disk cross PR', 'n': 80, 'nCross': 40, 'stageCut': 0.368877790913496}
+{'case': 'gas long counter PR', 'n': 10, 'stageCut': 0.37192547112590935}
+{'case': 'gas long counter PR', 'n': 20, 'stageCut': 0.37210805384795675}
+{'case': 'gas long counter PR', 'n': 40, 'stageCut': 0.3719691550212226}
+{'case': 'gas long counter PR', 'n': 80, 'stageCut': 0.37211712540637026}
+
+== E. shape invariance: films and friction off, long module vs disk of the same area, both solved 1-D
+{'case': '{}', 'long': 0.3889193488471494, 'disk': 0.38891081231813296, 'area_ratio': 0.9999392000000001}
+{'case': "{'counterCurrent': 'false'}", 'long': 0.37627218573734245, 'disk': 0.3762641169519467, 'area_ratio': 0.9999392000000001}
+{'case': "{'feedInLumen': 'false'}", 'long': 0.3889193488471494, 'disk': 0.38891081231813296, 'area_ratio': 0.9999392000000001}
+
+== F1. gas cross flow (ideal, isothermal, no films, no friction) vs an independent 2-D integration
+model 10x20 {'mod.stageCut': 0.38609660858723854, 'mod.y_perm[1]': 0.7436836211555083, 'mod.A_o': 1.130904592112324}
+model 20x40 {'mod.stageCut': 0.38627843110441434, 'mod.y_perm[1]': 0.7434412384969524, 'mod.A_o': 1.130904592112324}
+model 40x80 {'mod.stageCut': 0.3862592064957854, 'mod.y_perm[1]': 0.7434257515086165, 'mod.A_o': 1.130904592112324}
+reference 40x80 {'stageCut': np.float64(0.38665141057793206), 'y_perm': np.float64(0.7425606951110456)}
+reference 160x320 {'stageCut': np.float64(0.3867297012557791), 'y_perm': np.float64(0.7426197926568416)}
+
+== F2. DCMD with vapour flux off and films very large: a pure heat exchanger, UA = k_m/delta*A_lm
+long counter                 NTU  0.293  Cr 0.304  eps model 0.24506  analytic 0.24505  diff +0.004 %
+long co-current              NTU  0.293  Cr 0.304  eps model 0.24330  analytic 0.24329  diff +0.003 %
+long counter, shell feed     NTU  0.293  Cr 0.304  eps model 0.24506  analytic 0.24505  diff +0.004 %
+long counter, NTU ~ 3        NTU  2.928  Cr 0.304  eps model 0.90542  analytic 0.90552  diff -0.011 %
+disk cross flow              NTU  0.293  Cr 0.304  eps model 0.24422  analytic 0.24425  diff -0.011 %
+disk cross flow, shell feed  NTU  0.293  Cr 0.304  eps model 0.24425  analytic 0.24425  diff -0.001 %
+plate cross flow, NTU ~ 3    NTU  2.928  Cr 0.304  eps model 0.86822  analytic 0.86927  diff -0.121 %
+
+== G. calculated maldistribution: 5 channels (wall annulus + 4 bulk) vs uniform shell
+gas, shell feed    no spread (sigma -> 0)               -0.1 %   sigma_Phi 0.000   wall-annulus flow 2.1 %
+gas, shell feed    1 fiber/cell (no lateral mixing)    -35.5 %   sigma_Phi 0.387   wall-annulus flow 0.9 %
+gas, shell feed    10 fibers/cell                       -4.0 %   sigma_Phi 0.122   wall-annulus flow 1.9 %
+gas, shell feed    100 fibers/cell                      -0.5 %   sigma_Phi 0.039   wall-annulus flow 2.1 %
+gas, shell feed    auto: molecular lateral mixing       -0.8 %   sigma_Phi 0.049   wall-annulus flow 2.1 %
+DCMD, lumen feed   no spread (sigma -> 0)               -0.0 %   sigma_Phi 0.000   wall-annulus flow 14.2 %
+DCMD, lumen feed   1 fiber/cell (no lateral mixing)    -36.6 %   sigma_Phi 0.443   wall-annulus flow 5.6 %
+DCMD, lumen feed   10 fibers/cell                       -2.3 %   sigma_Phi 0.140   wall-annulus flow 13.0 %
+DCMD, lumen feed   100 fibers/cell                      -0.2 %   sigma_Phi 0.044   wall-annulus flow 14.1 %
+DCMD, lumen feed   auto: molecular lateral mixing      -36.6 %   sigma_Phi 0.443   wall-annulus flow 5.6 %
+DCMD, shell feed   no spread (sigma -> 0)               +0.0 %   sigma_Phi 0.000   wall-annulus flow 14.2 %
+DCMD, shell feed   1 fiber/cell (no lateral mixing)    -21.5 %   sigma_Phi 0.443   wall-annulus flow 12.0 %
+DCMD, shell feed   10 fibers/cell                       -2.4 %   sigma_Phi 0.140   wall-annulus flow 14.2 %
+DCMD, shell feed   100 fibers/cell                      -0.3 %   sigma_Phi 0.044   wall-annulus flow 14.1 %
+DCMD, shell feed   auto: molecular lateral mixing      -21.5 %   sigma_Phi 0.443   wall-annulus flow 12.0 %
+RO, shell feed     no spread (sigma -> 0)               -0.0 %   sigma_Phi 0.000   wall-annulus flow 0.2 %
+RO, shell feed     1 fiber/cell (no lateral mixing)    -47.8 %   sigma_Phi 0.349   wall-annulus flow 0.1 %
+RO, shell feed     10 fibers/cell                       -6.8 %   sigma_Phi 0.110   wall-annulus flow 0.2 %
+RO, shell feed     100 fibers/cell                      -0.7 %   sigma_Phi 0.035   wall-annulus flow 0.2 %
+RO, shell feed     auto: molecular lateral mixing      -23.1 %   sigma_Phi 0.209   wall-annulus flow 0.1 %

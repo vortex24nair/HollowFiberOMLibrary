@@ -1,0 +1,22 @@
+// Run from the folder that contains HollowFiber/:  omc HollowFiber/Resources/Scripts/runExamples.mos
+installPackage(Modelica, "4.0.0"); getErrorString();
+loadModel(Modelica, {"4.0.0"}); getErrorString();
+loadFile("HollowFiber/package.mo"); getErrorString();
+checkModel(HollowFiber.Examples.DMHP_Nominal); getErrorString();
+simulate(HollowFiber.Examples.DMHP_Nominal, stopTime=1, numberOfIntervals=1); getErrorString();
+val(m_removed, 1); val(WVC.r_p, 1); val(VP.r_p_stage, 1); val(RM.r_vb, 1);
+val(WVC.W, 1); val(VP.W, 1); val(AH.W_AH, 1); val(DM.W_fan, 1); val(RM.W_fan, 1); val(AH.W_fan, 1);
+val(W_DMHP, 1); val(SMER_DMHP, 1);
+simulate(HollowFiber.Examples.SMHP_Nominal, stopTime=1, numberOfIntervals=1); getErrorString();
+val(VP.W, 1); val(SMER_SMHP, 1);
+simulate(HollowFiber.Examples.Validation.SekinoROAxial, stopTime=1, numberOfIntervals=1); getErrorString();
+simulate(HollowFiber.Examples.CO2CH4RealGas, stopTime=1, numberOfIntervals=1); getErrorString();
+val(mod.stageCut, 1); val(mod.y_perm[1], 1); val(ret.inlet.T, 1);
+simulate(HollowFiber.Examples.SeawaterDCMD, stopTime=1, numberOfIntervals=1); getErrorString();
+val(MD.J_total, 1); val(MD.energyBalanceError, 1);
+simulate(HollowFiber.Examples.ThinDiskDCMD, stopTime=1, numberOfIntervals=1); getErrorString();
+val(MD.J_total, 1); val(MD.feedOut.T, 1); val(MD.fullCrossFlow, 1);
+simulate(HollowFiber.Examples.ThinDiskGas, stopTime=1, numberOfIntervals=1); getErrorString();
+val(mod.stageCut, 1); val(ret.inlet.T, 1);
+simulate(HollowFiber.Examples.ROMaldistribution, stopTime=1, numberOfIntervals=1); getErrorString();
+val(RO.Q_perm, 1); val(RO.shellFlowFraction[2], 1); val(RO.sigmaPhi, 1);
