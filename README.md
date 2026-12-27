@@ -198,7 +198,7 @@ or in a script with `installPackage(Modelica, "4.0.0")`.
 ### Step 2: get the library
 
 ```bash
-git clone https://github.com/<your-user>/HollowFiber.git
+git clone https://github.com/vortex24nair/HollowFiber.git
 ```
 
 or download the ZIP from the repository page (*Code > Download ZIP*) or from the *Releases* page, and unzip it.
